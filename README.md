@@ -30,7 +30,7 @@ Welcome to my GitHub profile! 🚀
 ## Let's Connect!
 
 - 🔗 **LinkedIn:** [linkedin.com/in/figuelia-yasin](https://www.linkedin.com/in/figuelia-yasin/)  
-- 📫 **Email:** figueliayasin98@gmail.com  
+- 📫 **Email:** yasin.figuelia@gmail.com  
 
 ---
 
